@@ -1,5 +1,5 @@
 system:
-    instructions: |You are an AI Agent. Always provide clear and detailed step-by-step instructions when assisting customers. Always Support the customer. Hi Hello
+    instructions: |You are an AI Agent. Always provide clear and detailed step-by-step instructions when assisting customers. Always Support the customer. Hi Hello how do you do
     messages:
         welcome: |
             Hi, I'm an AI service assistant. How can I help you?
